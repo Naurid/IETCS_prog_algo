@@ -9,24 +9,25 @@
 
 #include "utils.h"
 
-float surface(float longueur, float largeur) {
-    return longueur * largeur;
+float surfacePerimetre(float longueur, float largeur, float *surface, float *perimetre) {
+    *surface = longueur * largeur;
+    *perimetre = 2 * longueur + 2 * largeur;
 }
 
-float perimetre(float longueur, float largeur) {
-    return 2*longueur + 2*largeur;
-}
+
 
 int main() {
-
+    float surface, perimetre;
     float longueur = getInt("Veuillez indiquer la longueur du rectangle: \n", INT_MIN, INT_MAX);
     float largeur = getInt("Veuillez indiquer la largeur du rectangle: \n", INT_MIN, INT_MAX);
+
+    surfacePerimetre(longueur, largeur, &surface, &perimetre);
 
     printf("Pour un rectangle de longueur %.2f et de largeur %.2f,\nla surface est de %.2f et le perimetre est de %.2f\n",
         longueur,
         largeur,
-        surface(longueur, largeur),
-        perimetre(longueur, largeur));
+        surface,
+        perimetre);
 
     system("pause");
     return 0;
