@@ -9,7 +9,7 @@ int main() {
 
     if (year < 1582) {
         printf("Annee non valide");
-        system("pause")
+        system("pause");
         return 0;
     }
 

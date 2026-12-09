@@ -158,3 +158,8 @@ foreach(i RANGE 1 31)
     add_executable(4.6.3.${i} "4.6.3/4.6.3.${i}/main.c"
             "utils.c")
 endforeach()
+foreach(i RANGE 1 30)
+    add_executable(fonctions.${i} "fonctions/fonctions.${i}/main.c"
+            "utils.c")
+endforeach()
+add_executable(04122026 exercice_04102026/Vilics_04_decembre_Devoir.c)
